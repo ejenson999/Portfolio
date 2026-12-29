@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Eric Jenson portfolio</title>
+<meta name="claude:search" content="Engineering portfolio of Eric Jenson, a mechanical engineering student. Shows solar, turbine, materials testing and design projects with charts and lab photos, plus skills, experience and contact details. Bright yellow and white personal website, also known as an e-portfolio.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;650&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17191d);--ink:light-dark(#15171c,#f1f1ee);--mute:light-dark(#555a63,#b3b7bf);--line:light-dark(#d9dbde,#3a3e46);--blue:light-dark(#1f4fb8,#86abff);--soft:light-dark(#f3f3f0,#212429)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:auto;padding-inline:max(5vw,16px)}
+h1,h2,h3{font-weight:650;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:clamp(27px,3.6vw,40px)}h3{font-size:19px}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px}img,svg{display:block;max-width:100%}img{height:auto}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<style>
+header{background:#ffcd1c;color:#15171c;overflow:hidden}
+nav{display:flex;gap:4px 22px;flex-wrap:wrap;padding-top:14px}nav a{padding:11px 0;text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:end}
+.hero div{padding-block:40px 64px;align-self:center}.hero h1{font-size:clamp(38px,5.6vw,60px)}.hero p{margin-top:16px;font-size:19px}
+.btn{display:inline-block;margin:24px 10px 0 0;padding:11px 18px;background:#15171c;color:#fff;text-decoration:none;font-weight:500;border-radius:4px}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.hero div{padding-block:28px 8px}.hero svg{max-height:270px;margin:auto}}
+</style>
+<header><div class="w"><nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div><h1>Eric Jenson</h1><p>Mechanical engineering junior at North Dakota State University, with minors in robotics and energy engineering.</p><p>I'm looking for a summer 2027 internship in the Twin Cities or Fargo, ideally in energy.</p><a class="btn" href="#projects">See the projects</a></div>
+<svg viewBox="0 0 560 420" style="overflow:visible" role="img" aria-label="Illustration of a solar panel on a single-axis tracker, tilted toward the sun">
+<path d="M20 330A270 270 0 0 1 540 330" fill="none" stroke="#15171c" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
+<circle cx="452" cy="138" r="58" fill="#fff"/><circle cx="452" cy="138" r="42" fill="#ff7a1a"/>
+<rect x="-1600" y="372" width="3600" height="60" fill="#e0ac00"/><path d="M150 372h250l30 14H110z" fill="#b98c00"/>
+<path d="M254 372l14-120h20l14 120z" fill="#3b4048"/><path d="M278 252h10l14 120h-16z" fill="#23262c"/><rect x="212" y="358" width="132" height="16" fill="#23262c"/>
+<g transform="rotate(46 278 246)"><rect x="118" y="226" width="320" height="22" fill="#fff"/><rect x="118" y="218" width="320" height="16" fill="#1f4fb8"/><path d="M158 218v16M198 218v16M238 218v16M278 218v16M318 218v16M358 218v16M398 218v16" stroke="#9fc0ff" stroke-width="2"/><rect x="118" y="248" width="320" height="6" fill="#8d939c"/></g>
+<circle cx="278" cy="250" r="17" fill="#15171c"/><circle cx="278" cy="250" r="6" fill="#ffcd1c"/></svg></div></div></header>
+<style>
+.pj{padding-block:clamp(44px,6vw,80px);border-bottom:1px solid var(--line)}
+.top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px 48px;align-items:end;margin-bottom:30px}.tag{color:var(--mute);font-size:15px;margin-bottom:8px}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px 48px;align-items:start}.two.even{grid-template-columns:repeat(2,minmax(0,1fr))}
+ul{margin:0;padding-left:20px}li{margin-bottom:9px}figure{margin:0}figure img{width:100%;border-radius:3px}figcaption{font-size:14px;color:var(--mute);margin-top:8px}.stack>*+*{margin-top:22px}
+.big{font-size:clamp(44px,6vw,68px);font-weight:650;line-height:1}.big+p{margin-top:8px}
+.bar{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:center;margin-bottom:14px;font-size:15px}.bar i{display:flex;align-items:center;font-style:normal;font-size:14px;gap:8px;white-space:nowrap;margin:3px 0}.bar b{display:block;height:17px;background:var(--blue)}.bar b.f{background:#ffcd1c}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}td,th{padding:9px 8px 9px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:400}th{color:var(--mute)}
+@media(max-width:680px){.top,.two,.two.even{grid-template-columns:minmax(0,1fr)}table{font-size:14px}}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.steps li{background:var(--soft);padding:16px;margin:0;font-size:15px;border-top:6px solid var(--line)}.steps li.on{border-color:#ffcd1c}.steps strong{display:block}@media(max-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<main id="projects">
+<section class="pj"><div class="w"><div class="top"><div><p class="tag">Personal project, in progress</p><h2>Single-axis solar tracker</h2></div><p>A small panel that turns to follow the sun, tested beside an identical fixed panel to measure how much energy tracking really adds.</p></div>
+<ul class="steps"><li class="on"><strong>Design, under way</strong>Base, servo upright and idler upright modeled in SolidWorks</li><li><strong>Build, next</strong>3D print the mount and fit the servo and panels</li><li><strong>Control</strong>Arduino reads two light sensors and turns the servo toward the brighter side</li><li><strong>Test</strong>Log power from both panels and compare the energy</li></ul></div></section>
+
+<section class="pj"><div class="w"><div class="top"><div><p class="tag">Team project, renewable energy, fall 2026</p><h2>Tracking beat a fixed panel by 22% in Phoenix</h2></div><p>We modeled a 420 W solar panel hour by hour on four days of the year and compared a tilted fixed mount with a single-axis tracker.</p></div>
+<div class="two"><figure><div id="solar"></div><figcaption>Modeled daily energy in kWh: tracker in blue, fixed panel in yellow. Total: 11.92 against 9.74 kWh.</figcaption></figure>
+<ul><li>Built in Excel from NSRDB weather data, with sun position, irradiance on the tilted panel, cell temperature and power for each hour.</li><li>Tracking gained 53% in June but lost 9% in December, when the low southern sun favors a panel tilted south.</li><li>Heat pushed summer cell temperatures above 53 °C and lowered efficiency.</li><li>We recommended tracking for ground-mounted sites, and a fixed panel for rooftops or where simplicity matters most.</li></ul></div></div></section>
+
+<section class="pj"><div class="w"><div class="top"><div><p class="tag">Team lab, renewable energy, fall 2026</p><h2>Testing a Pelton turbine against theory</h2></div><p>We loaded a small turbine with a band brake at two flow rates to find its torque, power and efficiency across its speed range.</p></div>
+<div class="two"><figure><svg id="pel" height="330" role="img" aria-label="Shaft power against speed for two flow rates. Peaks are 7.3 watts at 778 rpm and 20.7 watts at 1320 rpm."></svg><figcaption>Measured shaft power against speed.</figcaption></figure>
+<div class="stack"><div><div class="big">59%</div><p>peak efficiency at both flow rates</p></div><ul><li>Best performance came with the buckets moving at about half the speed of the water jet, as theory predicts.</li><li>Measured power was about half of the ideal Euler prediction. Bucket friction, bearing friction, air drag and jet losses explain much of the gap.</li><li>We also found the calculated jet speed was 11 to 12% above the ideal limit, which pointed to an error in the assumed nozzle opening or the pressure reading.</li></ul></div></div></div></section>
+
+<section class="pj"><div class="w"><div class="top"><div><p class="tag">Team lab, materials science, fall 2026</p><h2>A carbon fiber beam that cracked but kept holding</h2></div><p>We designed and cast a concrete beam with three carbon fiber strands, then loaded it to failure in four-point bending (ASTM C1341).</p></div>
+<div class="two"><div class="stack"><figure><img src="img/beam-cracked.jpg" width="760" height="187" alt="Concrete beam with two cracks, still held together"><figcaption>Both cracks formed under the loading points. The fibers held the pieces together.</figcaption></figure><figure><img src="img/beam-faces.jpg" width="620" height="212" alt="Broken faces of the three beam pieces"><figcaption>The dark spots are fibers, which ended up near mid-height instead of near the bottom.</figcaption></figure></div>
+<div class="stack"><div><div class="big">2.4×</div><p>the flexural strength of the plain control beam: 2.41 against 0.99 MPa</p></div><ul><li>After cracking, it still carried about 61% of its peak stress. The control lost nearly all of its load.</li><li>Weak points: fibers too close to the middle, poor bonding and air voids.</li><li>Our fixes: set the fibers 2 to 3 mm from the bottom, pre-wet them with cement paste, and measure and compact the mix.</li><li>One reinforced beam was tested, so more tests are needed to confirm the gain.</li></ul></div></div></div></section>
+
+<section class="pj"><div class="w"><div class="top"><div><p class="tag">Team labs, materials science, fall 2026</p><h2>How steel and aluminum fail</h2></div><p>Tensile tests on an MTS load frame (ASTM E8) and Charpy impact tests from −196 to 120 °C (ASTM E23).</p></div>
+<div class="two even"><div class="stack"><figure><img src="img/fracture.jpg" width="658" height="547" alt="Magnified round fracture surface of a steel tensile specimen"><figcaption>Steel fracture surface under a Keyence digital microscope.</figcaption></figure><h3>Tensile results</h3><table><thead><tr><th>Specimen</th><th>Modulus, Msi</th><th>Yield, ksi</th><th>Ultimate, ksi</th></tr></thead><tbody><tr><td>Steel, test 1</td><td>27.9</td><td>106.6</td><td>125.6</td></tr><tr><td>Steel, test 3</td><td>31.3</td><td>67.0</td><td>80.7</td></tr><tr><td>Aluminum, average</td><td>9.8</td><td>51.8</td><td>54.3</td></tr></tbody></table><p>The two steel bars had similar stiffness but very different strength. That pointed to a difference in the bars themselves, not the test speed.</p></div>
+<div class="stack"><figure><img src="img/tensile-bars.jpg" width="624" height="536" alt="Eight halves of broken steel and aluminum tensile bars"><figcaption>Broken tensile bars. The aluminum necked to a sharp point.</figcaption></figure><h3>Impact energy absorbed</h3><div id="cha"></div><p>Steel (blue) turned brittle in the cold, while aluminum (yellow) stayed tough. We estimated the steel's transition at 0 °C or 57 °C, depending on the definition used.</p></div></div></div></section>
+
+<section class="pj"><div class="w"><div class="two even"><div><p class="tag">Team proposal, technical writing, fall 2026</p><h2>Solar-heated bus shelter</h2><figure style="margin-block:22px"><img src="img/shelter.jpg" width="599" height="399" alt="Concept image of an enclosed bus shelter with a glass front"><figcaption>Concept image from the proposal.</figcaption></figure><p>A 4-person proposal to NDSU Parking and Transportation Services for enclosed, insulated shelters with solar panels, battery storage and thermostat-controlled heat. We compared two alternative designs and identified the building, energy, electrical and accessibility codes that apply.</p></div>
+<div><p class="tag">Team lab, renewable energy, fall 2026</p><h2>Solar panel field test</h2><figure style="margin-block:22px"><img src="img/panel.jpg" width="425" height="372" alt="Solar panel on a wheeled test cart" style="aspect-ratio:3/2;object-fit:cover"><figcaption>The test cart in Fargo.</figcaption></figure><p>We measured irradiance, voltage and power at three panel positions on an overcast October morning. Lowering the tilt from 57° to 41° raised output from 8.5 to 11.3 W, while voltage stayed near 30 V.</p></div></div></div></section>
+</main>
+<style>
+.info{padding-block:clamp(44px,6vw,76px)}.info h2{margin-bottom:22px}dl{margin:0}dt{font-weight:650}dd{margin:2px 0 18px}
+footer{background:#ffcd1c;color:#15171c;padding-block:56px}footer p{margin-top:12px;font-size:19px}footer a{display:inline-block;padding-block:6px}
+</style>
+<div class="w info two even"><section id="skills"><h2>Skills</h2><dl><dt>Software</dt><dd>Creo, SolidWorks (learning), MATLAB, Excel modeling and data analysis</dd><dt>Testing</dt><dd>Tensile, Charpy and flexure testing, MTS load frame, extensometer, digital microscope, pyranometer, tachometer</dd><dt>Certification</dt><dd>MATLAB Onramp, MathWorks, December 2026</dd><dt>Spring 2027 courses</dt><dd>Machine Design I, Heat and Mass Transfer, Introduction to Robotics, Energy Storage Technology, Product Design and Development</dd></dl></section>
+<section id="experience"><h2>Experience</h2><dl><dt>Seasonal highway maintenance worker</dt><dd>Anoka County Highway Department, summers 2025 and 2026. Patched and paved roads, flagged traffic in work zones, and inspected roads and reported hazards.</dd><dt>Retail coworker</dt><dd>Kwik Trip, Anoka. Part-time from January to August 2024, then school breaks until March 2026. Ran the register, stocked and cleaned the store, showed new coworkers how to do tasks, and completed regular online safety training.</dd><dt>Education</dt><dd>B.S. in Mechanical Engineering, North Dakota State University, expected May 2028. Minors in Robotics and Energy Engineering, and a Certificate in Energy Generation.</dd></dl></section></div>
+<footer id="contact"><div class="w"><h2>Get in touch</h2><p><a href="mailto:ejenson999@gmail.com">ejenson999@gmail.com</a><br><a href="https://www.linkedin.com/in/eric-jenson-mn">linkedin.com/in/eric-jenson-mn</a></p></div></footer>
+<script>{
+const row=(n,rs,max,u)=>`<div class="bar"><span>${n}</span><div>${rs.map((v,i)=>`<i><b class="${i?'f':''}" style="width:${v/max*78}%"></b>${v}${u}</i>`).join('')}</div></div>`;
+document.getElementById('solar').innerHTML=[['March 1',1.76,1.77],['June 1',4.49,2.93],['September 1',3.64,2.81],['December 1',2.03,2.23]].map(d=>row(d[0],[d[1].toFixed(2),d[2].toFixed(2)],4.49,'')).join('');
+document.getElementById('cha').innerHTML=[['−196 °C',2.4,40.7],['24 °C',16.3,43.4],['120 °C',27.1,47.7]].map(d=>row(d[0],[d[1],d[2]],47.7,' J')).join('');
+const s=document.getElementById('pel');s.style.width='100%';
+const A=[[113,1.24],[778,7.33],[938,5.9],[1067,5.03],[1353,0]],B=[[1320,20.73],[1546,17],[1720,8.11],[1772,5.57],[1909,0]];
+const draw=()=>{const W=s.clientWidth,H=330,x=v=>36+v/2000*(W-52),y=v=>H-44-v/24*(H-70);if(!W)return;
+const L=(D,c)=>`<polyline points="${D.map(p=>x(p[0])+','+y(p[1])).join(' ')}" fill="none" stroke="${c}" stroke-width="3"/>`+D.map(p=>`<circle cx="${x(p[0])}" cy="${y(p[1])}" r="5" fill="${c}"/>`).join('');
+s.innerHTML=`<g font-size="13" fill="var(--mute)">${[0,10,20].map(v=>`<path d="M36 ${y(v)}H${W-16}" stroke="var(--line)"/><text x="28" y="${y(v)+4}" text-anchor="end">${v}</text>`).join('')}${[0,500,1000,1500,2000].map(v=>`<text x="${x(v)}" y="${H-24}" text-anchor="middle">${v}</text>`).join('')}<text x="${W/2}" y="${H-4}" text-anchor="middle">Speed, rpm</text><text x="4" y="14">Power, W</text></g>${L(A,'var(--blue)')}${L(B,'#f08a00')}<g font-size="14" fill="var(--ink)"><text x="${x(778)}" y="${y(7.33)-14}" text-anchor="middle">0.25 L/s, 7.3 W</text><text x="${x(1320)-12}" y="${y(20.73)+4}" text-anchor="end">0.36 L/s, 20.7 W</text></g>`};
+const ro=new ResizeObserver(draw);ro.observe(s);draw();
+}</script></body></html>
